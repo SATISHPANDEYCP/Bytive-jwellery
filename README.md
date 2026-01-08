@@ -32,3 +32,6 @@ npm run dev
 ## Ports
 - Backend: http://localhost:5000
 - Frontend: http://localhost:5173
+
+
+Live link: https://bytive-jwellery.vercel.app/ (it can take more time than local to fetch data, please refer to local. If data is not seeded then it will show nothing on the page)
