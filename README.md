@@ -1,5 +1,15 @@
 # Bytive Jewellery PDP
 
+## Prerequisites / Requirements
+
+Before running this project, make sure you have the following installed:
+
+- **Node.js** (v16.x or higher)
+- **npm** (comes with Node.js)
+- **MongoDB** (v5.x or higher)
+  - Either install MongoDB locally OR use MongoDB Atlas (cloud)
+
+
 ## Setup & Run
 
 ### 1. Backend
